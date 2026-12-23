@@ -1,0 +1,4 @@
+*.csv
+*.pdf
+*.db
+date/database.db
